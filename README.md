@@ -1,0 +1,1 @@
+Hello! My name is Ender Zeleny, and I'm currently doing courses in the UI/UX Design Certificate and Full Stack Web Development Diploma at the University of Alberta. I'm from rural central Alberta, and I currently live on a farm. One of my favourite animals is a bird common in the area, the Black-billed magpie.
